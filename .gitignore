@@ -6,3 +6,10 @@ __pycache__/
 .Python
 *.db
 *.log
+node_modules/
+greenlead/node_modules/
+greenlead/.venv/
+greenlead/data/*.db
+greenlead/data/*.db-*
+greenlead/data/*.txt
+.DS_Store
